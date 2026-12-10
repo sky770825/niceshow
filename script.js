@@ -2,7 +2,7 @@
 
 // 版本檢查機制：防止用戶使用舊版本
 (function() {
-    const CURRENT_VERSION = window.APP_VERSION || 'v2.0.3'; // 與 index.html 中的版本號保持一致
+    const CURRENT_VERSION = window.APP_VERSION || 'v2.0.4'; // 與 index.html 中的版本號保持一致
     const VERSION_KEY = 'app_version';
     
     // 檢查版本是否更新
@@ -30,6 +30,7 @@ const addressMap = {
     '四維路70號': 'https://maps.app.goo.gl/k3rPvM6UwQJqwC5k7',
     '四維路72號': 'https://maps.app.goo.gl/VP9nyyYg2n244WF49',
     '四維路77號': 'https://maps.app.goo.gl/ejp7GDgoJEyyEKZ56',
+    '四維路92號': 'https://www.google.com/maps/search/?api=1&query=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A5%8A%E6%A2%85%E5%8D%80%E5%9B%9B%E7%B6%AD%E8%B7%AF92%E8%99%9F',
     '四維路190號': 'https://maps.app.goo.gl/JzDhpp6KHtuRZFfBA',
     '四維路216號': 'https://maps.app.goo.gl/LFtp8Cg33KXoSE1A7',
     '四維路218號': 'https://maps.app.goo.gl/89A6N9QCSgAURCFv9'
